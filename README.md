@@ -1,5 +1,5 @@
 # Emfuleni Municipality Service Request System
-**Project Name:** EmfuleniMunicipalityApp
+**Project Name:** EmfuleniServiceAppSectionBQ1
 **Module:** SDT621 - Formative Assessment 1 (Section B Q1)
 
 ## Project Description
